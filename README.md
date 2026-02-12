@@ -40,7 +40,7 @@ PowerShell • Python (security automation)
 
 Systems / Infrastructure
 
-Linux (Pop!_OS, Ubuntu)
+Linux (Pop!_OS, Ubuntu, RedHat, Kali)
 
 Windows Server & Active Directory
 
