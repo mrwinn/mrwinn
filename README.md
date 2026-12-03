@@ -1,129 +1,49 @@
-🔐 MRWINN | Cybersecurity • DFIR • Splunk • SOC Operations
+# Karattius (mrwinn) · Purple Team | Cloud & Infrastructure Security
 
-Cybersecurity professional, U.S. Army veteran, and IBM Data Center Technician focused on
-threat detection, incident response, SIEM engineering, and real-world defensive operations.
+**Data Center Technician III @ IBM · Retired U.S. Army (13 yrs) · BS Cybersecurity (WGU) · Dallas–Fort Worth, TX**
 
-I build hands-on labs, detection content, and DFIR workflows that simulate real attacker behavior —
-bridging the gap between enterprise infrastructure, SOC operations, and cyber defense.
+I spent 13 years in the Army across network engineering, systems engineering, and HR, and I now work hands-on with enterprise servers and IBM mainframe (IMS) infrastructure at IBM. I'm building toward **purple team work on cloud and AI infrastructure**: attacking systems, detecting the attacks, and documenting both sides. Long term, I'm focused on **Red Hat OpenShift and AI platform security**.
 
-🛡️ Core Focus Areas
+---
 
-Digital Forensics & Incident Response (DFIR)
+## 🔭 What I'm working on now
 
-SIEM Engineering & Detection (Splunk)
+| Project | What it is | Status |
+|---|---|---|
+| [**aws-career-labs**](https://github.com/mrwinn/aws-career-labs) | 12 hands-on AWS labs, from account hardening through AI infrastructure, each documented with architecture, security controls, and lessons learned | 🟢 2 / 12 complete |
+| [**purple-team-detection-lab**](https://github.com/mrwinn/purple-team-detection-lab) | Attack → detect → document. Kali, Windows Server 2022 (AD), Ubuntu Server and Security Onion on KVM/libvirt, with detections mapped to MITRE ATT&CK | 🟡 Building |
+| [**homelab**](https://github.com/mrwinn/homelab) | Proxmox VE on a Ryzen 9 5950X: ZFS RAID1 boot, a ~21 TB raidz1 storage pool, LXC services with GPU passthrough, and Tailscale mesh access | 🟢 Running |
 
-SOC Operations & Threat Hunting
+---
 
-Enterprise Infrastructure Security
+## 🧭 Purple team focus
 
-Cyber Lab Simulation & Adversary Emulation
+- **Offense:** Pentest+ · Kali · adversary emulation · AI security testing (IBM X-Force Red)
+- **Defense:** Detection engineering · SIEM (Splunk SPL, Security Onion) · Sysmon · DFIR · MITRE ATT&CK mapping
+- **Cloud & infrastructure:** AWS · Linux (RHEL/Fedora, Ubuntu) · Windows Server & AD · KVM, Proxmox, Docker · networking & segmentation
+- **Automation:** Python · PowerShell · Bash
 
-🧰 Technical Skills
+---
 
-Security & DFIR
+## 🗺️ Roadmap
 
-Incident response workflows
+```
+AWS Solutions Architect Associate  →  RHCSA  →  OpenShift Admin (EX280)  →  AI Infrastructure Security
+```
 
-Log analysis & correlation
+---
 
-Threat detection engineering
+## 🏆 Certifications & credentials
 
-MITRE ATT&CK mapping
+**Certifications:** CompTIA Security+ · CompTIA Network+ · CompTIA Pentest+ · (ISC)² SSCP · Google Cybersecurity Professional Certificate
 
-SIEM / Tools
+**Splunk:** Search Expert (101 / 102 / 103) · Administration & Advanced Topics
 
-Splunk Enterprise & SPL
+**IBM:** Generative AI for Cybersecurity Professionals · Incident Response & Digital Forensics · Think Like a Hacker · Ethical Hacking with Kali Linux · X-Force Red Security Testing for AI Environments · Linux on IBM LinuxONE (Intermediate)
 
-Wireshark • Sysmon • Velociraptor
+---
 
-PowerShell • Python (security automation)
+## 📫 Connect
 
-Systems / Infrastructure
-
-Linux (Pop!_OS, Ubuntu, RedHat, Kali)
-
-Windows Server & Active Directory
-
-Virtualization & home SOC lab architecture
-
-Networking & segmentation
-
-🏆 Certifications
-
-CompTIA Security+
-
-CompTIA Network+
-
-Pentest+
-
-SSCP
-
-Google Cybersecurity Professional Certificate
-
-Splunk Search Expert (101/102/103)
-
-Splunk Administration & Advanced Topics
-
-IBM Generative AI for Cybersecurity Professionals
-
-🔬 Featured Projects
-🧪 Splunk Detection Lab
-
-Real-world attack simulation with:
-
-Sysmon + Windows logs ingestion
-
-Custom SPL detections
-
-MITRE ATT&CK-aligned dashboards
-
-Incident response playbooks
-
-➡ Demonstrates SOC analyst → detection engineer capability.
-
-🛠️ DFIR & Threat Hunting Toolkit
-
-Collection of:
-
-Log parsing scripts
-
-Investigation workflows
-
-Threat hunting queries
-
-Response documentation
-
-➡ Built for repeatable incident investigation.
-
-🖥️ Home SOC / Cyber Range
-
-Enterprise-style lab including:
-
-Segmented virtual network
-
-Attack simulation & telemetry capture
-
-Splunk SIEM pipeline
-
-Detection tuning & alert validation
-
-➡ Shows hands-on defensive engineering, not just theory.
-
-🚀 Professional Mission
-
-My goal is to advance into DFIR, Detection Engineering, or Cyber Defense roles where I can:
-
-Detect real adversaries
-
-Improve SOC visibility
-
-Reduce incident response time
-
-Strengthen enterprise security posture
-
-⚡ Fun Fact
-
-I don’t just study cybersecurity —
-I build full attack-and-defense environments to test it in real life.
-don’t just study cybersecurity —
-I build full attack-and-defense environments to test it in real life.
+<!-- Add your LinkedIn URL below, then delete this comment -->
+[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
